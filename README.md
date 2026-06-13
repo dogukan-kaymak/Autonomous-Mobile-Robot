@@ -1,8 +1,8 @@
-# MEE303: Mobile Robot & Remote Control System 🤖
+# Autonomous Mobile Robot & Remote Control System 🤖
 
 *Read this in [Turkish (Türkçe)](README.tr.md)*
 
-This repository contains the complete source code, hardware design documentation, and algorithms for an autonomous and remotely controlled mobile robot. Developed as part of the MEE303 Sensor Systems course, the robot is capable of navigating a 30cm-wide maze using real-time sensor processing and dynamic pathfinding algorithms.
+This repository contains the complete source code, hardware design documentation, and algorithms for an autonomous and remotely controlled mobile robot. The robot is capable of navigating a 30cm-wide maze using real-time sensor processing and dynamic pathfinding algorithms.
 
 ## 🌟 Key Features
 
@@ -49,4 +49,4 @@ The codebase is built using **C++** in **PlatformIO**, heavily utilizing Object-
    * Click **Upload**.
 
 ---
-*Developed for MEE303 Sensor Systems*
+*Developed by [Your Name]*

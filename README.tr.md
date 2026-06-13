@@ -1,8 +1,8 @@
-# MEE303: Mobil Robot & Uzaktan Kontrol Sistemi 🤖
+# Otonom Mobil Robot & Uzaktan Kontrol Sistemi 🤖
 
 *Bunu [İngilizce (English)](README.md) olarak okuyun*
 
-Bu depo (repository), otonom olarak ve uzaktan kontrolle çalışabilen bir mobil robotun tüm kaynak kodlarını, donanım tasarım belgelerini ve algoritmalarını içermektedir. MEE303 Sensör Sistemleri dersi kapsamında geliştirilen bu robot, gerçek zamanlı sensör veri işleme ve dinamik yol bulma algoritmaları kullanarak 30 cm genişliğindeki engelli labirentlerde navigasyon yapabilmektedir.
+Bu depo (repository), otonom olarak ve uzaktan kontrolle çalışabilen bir mobil robotun tüm kaynak kodlarını, donanım tasarım belgelerini ve algoritmalarını içermektedir. Gerçek zamanlı sensör veri işleme ve dinamik yol bulma algoritmaları kullanan bu robot, 30 cm genişliğindeki engelli labirentlerde kendi başına navigasyon yapabilmektedir.
 
 ## 🌟 Anahtar Özellikler
 
@@ -49,4 +49,4 @@ Kod altyapısı **PlatformIO** ortamında **C++** ile yazılmış olup, temiz bi
    * **Upload (Yükle)** butonuna tıklayın.
 
 ---
-*MEE303 Sensör Sistemleri için geliştirilmiştir*
+*Geliştirici: [Adınız Soyadınız]*
