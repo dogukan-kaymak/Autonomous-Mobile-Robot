@@ -56,4 +56,3 @@ The codebase is built using **C++** in **PlatformIO**, heavily utilizing Object-
    * Click **Upload**.
 
 ---
-*Developed by [Your Name]*
