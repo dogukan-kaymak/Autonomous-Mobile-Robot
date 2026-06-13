@@ -2,25 +2,32 @@
 
 *Bunu [İngilizce (English)](README.md) olarak okuyun*
 
-Bu depo (repository), otonom olarak ve uzaktan kontrolle çalışabilen bir mobil robotun tüm kaynak kodlarını, donanım tasarım belgelerini ve algoritmalarını içermektedir. Gerçek zamanlı sensör veri işleme ve dinamik yol bulma algoritmaları kullanan bu robot, 30 cm genişliğindeki engelli labirentlerde kendi başına navigasyon yapabilmektedir.
+Bu depo (repository), otonom olarak ve uzaktan kontrolle çalışabilen bir mobil robotun tüm kaynak kodlarını, donanım tasarım belgelerini, 3D mekanik modellerini ve algoritmalarını içermektedir. Gerçek zamanlı sensör veri işleme ve dinamik yol bulma algoritmaları kullanan bu robot, 30 cm genişliğindeki engelli labirentlerde kendi başına navigasyon yapabilmektedir.
 
 ## 🌟 Anahtar Özellikler
 
 * **Otonom Labirent Navigasyonu:** Canlı sensör verilerine dayanarak bilinmeyen ortamların haritasını çıkarmak ve gezinmek için özel `Flood Fill` (Taşma/Yayılma) ve `Sağ El Kuralı` algoritmaları uygulanmıştır.
+* **Özel 3D Baskı Şasi (Chassis):** Elektronik bileşenleri ve motorları verimli bir şekilde barındırmak için tamamen özel tasarlanmış, çok katmanlı 3D mekanik yapı (sensör tutucular ve plakalar dahil) içerir.
 * **TCP/IP Wi-Fi Haberleşmesi:** Uzaktan kumanda ile robot arasında özel olarak paketlenmiş seri verileri iletmek için iki ESP8266-01 modülü arasında İstemci-Sunucu (Client-Server) mimarisi kurulmuştur.
 * **Akıllı PID Kontrolü:** Ultrasonik ve IR sensörlerinden alınan verilerle Oransal-Türevsel (PD) mantık kullanılarak robot dar koridorlarda tam merkezde tutulur.
 * **Güvenli Mantık Seviyesi Entegrasyonu:** 5V mantık (Arduino Nano) ile 3.3V mantığı (ESP8266) güvenli bir şekilde birbirine bağlamak için özel tasarlanmış bir Voltaj Seviye Kaydırıcı (Gerilim Bölücü) devresi içerir.
 
-## 🛠️ Donanım Mimarisi
+## 🛠️ Donanım ve Mekanik Mimarisi
 
-### Kullanılan Bileşenler
+### Mekanik Tasarım (CAD)
+Robotun şasisi tamamen bilgisayar ortamında tasarlanmış ve 3D yazıcı ile üretilmiştir. Üretime hazır `.stl` ve `.step` dosyaları repoda yer almaktadır:
+* Yapısal bütünlük ve elektronik montajı için **Alt ve Üst Plakalar** (Under & Upper plates).
+* HC-SR04 ve Sharp IR modüllerinin milimetrik hizalanması için özel **Sensör Tutucular** (Sensors holder).
+* Katmanlar arası boşluğu sağlayan özel yapısal **Ayaklar** (Plate leg).
+
+### Elektronik Bileşenler
 * **Ana Mikrodenetleyici:** Arduino Nano (Mantık, sensör işleme, motor kontrolü)
 * **Wi-Fi / İletişim Modülü:** ESP8266-01 (TCP Bouncer)
-* **Sensörler:** 
+* **Sensors:** 
   * HC-SR04 (Ultrasonik - Ön mesafe)
   * Sharp IR GP2Y0A41SK0F (Kızılötesi - Yan mesafeler)
   * DHT11 (Sıcaklık / Nem telemetri verisi)
-* **Motor & Sürücü:** TB6612FNG Modülü ile sürülen TT Motorlar
+* **Motor & Sürücü:** TB6612FNG Modülü ile sürülen Çift TT DC Redüktörlü Motorlar
 * **Güç Yönetimi:** ESP8266 için LD1117V33 Voltaj Regülatörü
 
 ### Voltaj Seviyesi Kaydırma (5V ↔ 3.3V)
@@ -49,4 +56,3 @@ Kod altyapısı **PlatformIO** ortamında **C++** ile yazılmış olup, temiz bi
    * **Upload (Yükle)** butonuna tıklayın.
 
 ---
-*Geliştirici: [Adınız Soyadınız]*

@@ -2,25 +2,32 @@
 
 *Read this in [Turkish (Türkçe)](README.tr.md)*
 
-This repository contains the complete source code, hardware design documentation, and algorithms for an autonomous and remotely controlled mobile robot. The robot is capable of navigating a 30cm-wide maze using real-time sensor processing and dynamic pathfinding algorithms.
+This repository contains the complete source code, hardware design documentation, 3D mechanical models, and algorithms for an autonomous and remotely controlled mobile robot. The robot is capable of navigating a 30cm-wide maze using real-time sensor processing and dynamic pathfinding algorithms.
 
 ## 🌟 Key Features
 
 * **Autonomous Maze Navigation:** Implements custom `Flood Fill` (Breadth-First Search) and `Right-Hand Rule` algorithms to map and navigate unknown environments based on live sensor data.
+* **Custom 3D Printed Chassis:** Features a fully custom-designed, multi-tier 3D mechanical structure (including sensor holders and motor mounts) to house the electronics and drivetrain efficiently.
 * **TCP/IP Wi-Fi Communication:** Utilizes a Client-Server architecture between two ESP8266-01 modules to transmit custom-parsed serial data between the remote controller and the robot.
 * **Smart PID Control:** Keeps the robot centered in narrow corridors using proportional-derivative logic on the ultrasonic and IR sensors.
 * **Safe Logic Level Integration:** Features a custom-designed Voltage Level Shifter (Voltage Divider) to safely interface 5V logic (Arduino Nano) with 3.3V logic (ESP8266).
 
-## 🛠️ Hardware Architecture
+## 🛠️ Hardware & Mechanical Architecture
 
-### Components Used
+### Mechanical Design (CAD)
+The robot's chassis was entirely custom-designed and 3D printed. The `.stl` and `.step` files are available in the repository, featuring:
+* Upper and Under Plates for structural integrity and electronics mounting.
+* Custom Sensor Holders for optimal alignment of the HC-SR04 and Sharp IR modules.
+* Specially designed structural legs (`plate leg`, `small leg`) for multi-tier spacing.
+
+### Electronic Components
 * **Primary Microcontroller:** Arduino Nano (Logic, sensor processing, motor control)
 * **Wi-Fi / Comms Module:** ESP8266-01 (TCP Bouncer)
 * **Sensors:** 
   * HC-SR04 (Ultrasonic - Front distance)
   * Sharp IR GP2Y0A41SK0F (Infrared - Side distances)
   * DHT11 (Temperature / Humidity data telemetry)
-* **Actuation:** TT Motors driven by a TB6612FNG Module
+* **Actuation:** Dual TT DC Gear Motors driven by a TB6612FNG Module
 * **Power Management:** LD1117V33 Voltage Regulator for the ESP8266
 
 ### Voltage Level Shifting (5V ↔ 3.3V)
