@@ -1,8 +1,8 @@
 #include <ESP8266WiFi.h>
 
 // WiFi Credentials
-const char *ssid = "RasPiSpot";
-const char *password = "Mechatronics402";
+const char *ssid = "YOUR_WIFI_NAME";
+const char *password = "YOUR_WIFI_PASSWORD";
 
 // TCP Server (NodeMCU) Configuration
 // NOTE: Update this IP after NodeMCU server starts and displays its IP!

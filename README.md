@@ -4,6 +4,10 @@
 
 This repository contains the complete source code, hardware design documentation, 3D mechanical models, and algorithms for an autonomous and remotely controlled mobile robot. The robot is capable of navigating a 30cm-wide maze using real-time sensor processing and dynamic pathfinding algorithms.
 
+| Robot and remote controller | CAD model |
+|---|---|
+| <img src="photos/Autonomous_Robot_Hardware.jpeg" height="300" alt="Mobile robot and remote controller"> | <img src="photos/Autonomous_Robot_CAD_Model.png" height="300" alt="CAD model of the robot"> |
+
 ## 🌟 Key Features
 
 * **Autonomous Maze Navigation:** Implements custom `Flood Fill` (Breadth-First Search) and `Right-Hand Rule` algorithms to map and navigate unknown environments based on live sensor data.

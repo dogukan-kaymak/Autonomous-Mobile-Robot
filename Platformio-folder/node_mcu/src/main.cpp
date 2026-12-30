@@ -12,8 +12,8 @@
 #define I2C_adress 0x3C
 
 // WiFi Credentials
-const char *ssid = "RasPiSpot";
-const char *password = "Mechatronics402";
+const char *ssid = "YOUR_WIFI_NAME";
+const char *password = "YOUR_WIFI_PASSWORD";
 
 // TCP Server
 WiFiServer server(5000);

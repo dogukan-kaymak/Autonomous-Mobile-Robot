@@ -4,6 +4,10 @@
 
 Bu depo (repository), otonom olarak ve uzaktan kontrolle çalışabilen bir mobil robotun tüm kaynak kodlarını, donanım tasarım belgelerini, 3D mekanik modellerini ve algoritmalarını içermektedir. Gerçek zamanlı sensör veri işleme ve dinamik yol bulma algoritmaları kullanan bu robot, 30 cm genişliğindeki engelli labirentlerde kendi başına navigasyon yapabilmektedir.
 
+| Robot ve kumanda | CAD modeli |
+|---|---|
+| <img src="photos/Autonomous_Robot_Hardware.jpeg" height="300" alt="Mobil robot ve kumandası"> | <img src="photos/Autonomous_Robot_CAD_Model.png" height="300" alt="Robotun CAD modeli"> |
+
 ## 🌟 Anahtar Özellikler
 
 * **Otonom Labirent Navigasyonu:** Canlı sensör verilerine dayanarak bilinmeyen ortamların haritasını çıkarmak ve gezinmek için özel `Flood Fill` (Taşma/Yayılma) ve `Sağ El Kuralı` algoritmaları uygulanmıştır.
